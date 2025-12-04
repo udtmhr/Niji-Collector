@@ -1,0 +1,15 @@
+requests
+beautifulsoup4
+tweepy
+discord-webhook
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+openai
+chromadb
+apscheduler
+python-dotenv
+pyyaml
+pydantic
+google-generativeai
+playwright

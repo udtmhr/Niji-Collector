@@ -1,0 +1,21 @@
+app:
+  name: "NijiOshiCollector"
+  version: "0.1.0"
+  update_interval_minutes: 60
+
+collectors:
+  twitter:
+    enabled: true
+    target_users: [] # List of Twitter handles
+  nijisanji_official:
+    enabled: true
+
+integrations:
+  discord:
+    enabled: true
+  google_calendar:
+    enabled: true
+    calendar_id: "primary"
+
+ai:
+  model: "gpt-4o" # or gemini-pro

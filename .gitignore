@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+config/secrets.env
+chroma_db/
+data.db
+*.log
+.DS_Store
+temp_news.html
+next_data.json
+.agent/
